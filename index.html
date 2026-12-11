@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5e9d5"><meta name="description" content="今天不做大人 · 音乐 × 心理卡牌。用三个小问题，找回童年的一点点记忆。"><meta property="og:title" content="今天不做大人｜童年记忆收藏馆"><meta property="og:description" content="给已经长大的小朋友，放一小会儿假。"><title>今天不做大人｜童年记忆收藏馆</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header class="mast"><a class="brand" href="#home" aria-label="一见，回到首页"><img src="assets/logo.webp" alt="一见标志"><span><b>一见</b><i></i>洞见生活AI成长实验室</span></a><div class="mast-tools"><span class="edition">CHILDHOOD / VOL.01</span><button id="bgm-toggle" class="mast-audio" type="button" title="《一颗心（钢琴版）》" data-playing="false" hidden><span class="audio-note" aria-hidden="true">♫</span><span id="bgm-label">播放配乐</span></button></div></header>
+<main class="shell" id="main">
+<div class="progressline" aria-label="问卷进度"><span id="chapter">序章 · 01 / 06</span><div class="segments" id="segments"></div><button type="button" class="quiet reset" id="reset" title="清除本机草稿">重新开始</button></div>
+<div id="stage" class="stage" aria-live="off"></div>
+<footer class="footer"><span>music · cards · childhood</span><span>2026.12.13 · 北京五道口附近</span></footer>
+</main>
+<dialog id="media" aria-labelledby="media-title"><div class="modalhead"><h2 id="media-title"></h2><button type="button" class="close" aria-label="关闭">×</button></div><div id="media-body"></div></dialog>
+<audio id="bgm" preload="none" loop data-track="assets/bgm.mp3"></audio>
+<div class="toast" id="toast" role="status" hidden></div>
+<noscript>此问卷需要启用 JavaScript 才能使用。</noscript>
+</body></html>
